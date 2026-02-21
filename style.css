@@ -1,0 +1,76 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mainBox {
+    box-shadow: 3px 2px 3px
+}
+
+.opsBtn {
+    display: flex;
+    flex-direction: row;
+}
+
+.numrow1 {
+    display: flex;
+}
+
+.numrow2 {
+    display: flex;
+}
+
+.numrow3 {
+    display: flex;
+}
+
+.buttons {
+    width: 60px;
+    height: 27.3px;
+    background-color: rgb(255, 255, 255);
+    border: 0.1px solid rgba(0, 0, 0, 0.281);
+}
+
+.equal {
+    width: 100px;
+    height: 100px;
+}
+
+#result {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.733);
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.bodybtns {
+    display: flex;
+    flex-direction: row;
+}
+
+.rightbtn {
+    display: flex;
+    flex-direction: column;
+}
+
+.buttonsEqual {
+    border: 0.1px solid rgba(0, 0, 0, 0.281);
+    background-color: orange;
+    height: 109px;
+}
+
+.operator {
+    width: 60px;
+    height: 27.3px;
+    background-color: rgb(255, 255, 255);
+    border: 0.1px solid rgba(0, 0, 0, 0.281);
+}
